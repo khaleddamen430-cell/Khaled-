@@ -1,0 +1,6 @@
+{
+  "name": "كادر - مونتاج احترافي",
+  "description": "تطبيق مونتاج فيديو احترافي ومجاني بالكامل بدون علامة مائية مع تعديل المقاطع والسرعة والألوان والنصوص والتصدير بجودة عالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

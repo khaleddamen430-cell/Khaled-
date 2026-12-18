@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كادر</string>
+    <string name="app_tagline">مونتاج احترافي • مجاني 100%</string>
+    <string name="no_watermark_badge">بدون علامة مائية</string>
+    <string name="new_project">مشروع جديد</string>
+    <string name="import_video">استيراد فيديو</string>
+    <string name="import_audio">استيراد صوت</string>
+    <string name="my_projects">مشاريعي</string>
+    <string name="templates">القوالب</string>
+    <string name="settings">الإعدادات</string>
+    <string name="studio">الاستوديو</string>
+    <string name="export">تصدير</string>
+    <string name="empty_projects_title">ابدأ أول عمل احترافي لك</string>
+    <string name="empty_projects_subtitle">اختر فيديو من جهازك لتقطيعه وتعديل ألوانه وإضافة النصوص والموسيقى مجاناً بالكامل</string>
+    <string name="cd_app_logo">شعار تطبيق كادر للمونتاج</string>
+    <string name="cd_play_pause">تشغيل أو إيقاف المعاينة</string>
+    <string name="cd_undo">تراجع عن التعديل</string>
+    <string name="cd_redo">إعادة التعديل</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_delete">حذف</string>
+    <string name="cd_add_clip">إضافة مقطع فيديو</string>
+    <string name="cd_fullscreen">ملء الشاشة</string>
+    <string name="cd_split">تقسيم المقطع عند المؤشر</string>
+    <string name="cd_mute">كتم أو تفعيل الصوت</string>
+    <string name="cd_share">مشاركة الفيديو</string>
+</resources>
